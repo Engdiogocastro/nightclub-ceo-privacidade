@@ -18,14 +18,14 @@
 <body>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="sub">Nightclub CEO · DCast Game Studios · Última atualização: 14 de novembro de 2026</p>
+<p class="sub">Nightclub CEO · DCast Game Studios · Última atualização: 29 de novembro de 2026</p>
 
 <p>Esta política explica quais dados o jogo <b>Nightclub CEO</b> (Android, pacote <code>com.nightclubceo.game</code>) coleta, como eles são usados e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
 
 <h2>1. Resumo</h2>
 <ul>
   <li>O jogo <b>não pede cadastro</b>, nome, e-mail, telefone ou localização.</li>
-  <li>O seu progresso fica salvo <b>apenas no seu aparelho</b>.</li>
+  <li>O seu progresso fica salvo no seu aparelho. Se você entrar no <b>Google Play Games</b>, o seu nome de jogador e o seu XP aparecem no <b>ranking mundial</b>, e o <b>layout das suas casas</b> fica <b>público</b> para outros jogadores visitarem (veja a seção 4).</li>
   <li>Dados de uso anônimos só são enviados <b>se você aceitar</b>, e você pode desligar a qualquer momento.</li>
   <li>Os <b>vídeos de recompensa</b> são anúncios do <b>Google AdMob</b>, que você escolhe assistir em troca de prêmios no jogo. O AdMob usa o ID de publicidade do aparelho (veja a seção 4).</li>
   <li>Não vendemos dados pessoais.</li>
@@ -42,26 +42,31 @@
 
 <h2>3. Dados que ficam só no seu aparelho</h2>
 <ul>
-  <li><b>Progresso do jogo</b> (dinheiro, casas, itens, configurações): salvo localmente no aparelho. Ao desinstalar o app, ele é apagado.</li>
+  <li><b>Progresso do jogo</b> (dinheiro, funcionários, preços, histórico, configurações): salvo localmente no aparelho. Ao desinstalar o app, ele é apagado. Só o layout das casas é publicado, como explicado na seção 4.</li>
   <li><b>Fotos do pôster</b> (recurso opcional do Passe VIP): a foto escolhida é transformada em pôster dentro do próprio aparelho e não é enviada para nenhum servidor.</li>
 </ul>
 
-<h2>4. Anúncios (Google AdMob) e compras</h2>
-<p>O jogo oferece <b>vídeos de recompensa</b>: anúncios em vídeo que só aparecem quando você toca para assistir, em troca de um prêmio no jogo (por exemplo, dobrar o lucro da noite ou um item grátis por uma noite). Esses anúncios são fornecidos pelo <b>Google AdMob</b>, serviço do Google. Para exibir, medir e, quando permitido, personalizar os anúncios, o AdMob pode coletar o <b>ID de publicidade</b> do aparelho, o endereço IP, informações técnicas do aparelho e dados de interação com os anúncios. Você pode redefinir ou desativar o ID de publicidade nas configurações do Android (Google → Anúncios). Onde a lei exige (por exemplo, na União Europeia), o jogo mostra o formulário de consentimento do Google antes dos anúncios, e a escolha pode ser revista em Configurações → Privacidade dos anúncios. Saiba como o Google usa esses dados em <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
-<p>Esta versão não realiza compras com dinheiro real; o Passe VIP é gratuito durante o teste. Se isso mudar, esta política será atualizada antes.</p>
+<h2>4. Ranking mundial e boate pública (Google Play Games e Firebase)</h2>
+<p>Se você estiver conectado ao <b>Google Play Games</b> no aparelho, o jogo usa esse serviço do Google para o <b>ranking mundial</b>: ao fim de cada noite, envia o XP de cada casa e o XP total. Nos placares aparecem o seu <b>nome de jogador do Play Games</b>, o avatar e a pontuação, visíveis para os outros jogadores.</p>
+<p>Para o recurso <b>"Ver boate"</b>, ao fim de cada noite o jogo também grava no <b>Cloud Firestore</b> (Google Firebase) uma cópia pública das suas casas, ligada ao seu <b>ID de jogador do Play Games</b>: posição dos objetos, tamanho da casa, decoração, nome da casa, estrelas e XP de cada casa. A gravação usa o <b>Firebase Authentication</b> com a sua conta do Play Games, para que só você possa alterar a sua boate. <b>Qualquer jogador pode ver a sua boate</b> a partir do ranking. Nomes de casa com palavrões aparecem com asteriscos para os outros jogadores. Dinheiro, funcionários, preços, histórico e fotos do pôster <b>não</b> são enviados.</p>
+<p>Se você não estiver conectado ao Play Games, nada disso é enviado. Para remover a sua boate pública, escreva para o e-mail da seção 8.</p>
 
-<h2>5. Crianças</h2>
+<h2>5. Anúncios (Google AdMob) e compras</h2>
+<p>O jogo oferece <b>vídeos de recompensa</b>: anúncios em vídeo que só aparecem quando você toca para assistir, em troca de um prêmio no jogo (por exemplo, dobrar o lucro da noite ou um item grátis por uma noite). Esses anúncios são fornecidos pelo <b>Google AdMob</b>, serviço do Google. Para exibir, medir e, quando permitido, personalizar os anúncios, o AdMob pode coletar o <b>ID de publicidade</b> do aparelho, o endereço IP, informações técnicas do aparelho e dados de interação com os anúncios. Você pode redefinir ou desativar o ID de publicidade nas configurações do Android (Google → Anúncios). Onde a lei exige (por exemplo, na União Europeia), o jogo mostra o formulário de consentimento do Google antes dos anúncios, e a escolha pode ser revista em Configurações → Privacidade dos anúncios. Saiba como o Google usa esses dados em <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<p>O <b>Passe VIP</b> é uma assinatura mensal opcional vendida pelo <b>Google Play</b>. O pagamento é processado inteiramente pelo Google Play; o jogo não recebe nem guarda dados do seu cartão ou forma de pagamento, apenas a confirmação de que a assinatura está ativa. Você pode cancelar a qualquer momento na Google Play Store.</p>
+
+<h2>6. Crianças</h2>
 <p>O jogo não é direcionado a crianças menores de 13 anos e não coleta intencionalmente dados pessoais de crianças.</p>
 
-<h2>6. Seus direitos</h2>
-<p>Você pode, a qualquer momento: desligar o envio de dados de uso nas Configurações do jogo; apagar todo o progresso local desinstalando o app ou usando "Começar novo jogo"; e pedir informações ou a exclusão de dados pelo e-mail abaixo. Como os dados de uso são anônimos, para pedidos de exclusão informe, se possível, o "ID do aparelho" mostrado em Configurações → Testar envio de dados.</p>
+<h2>7. Seus direitos</h2>
+<p>Você pode, a qualquer momento: desligar o envio de dados de uso nas Configurações do jogo; apagar todo o progresso local desinstalando o app ou usando "Começar novo jogo"; sair do Google Play Games para parar de enviar pontuações e a sua boate; e pedir informações ou a exclusão de dados (incluindo a sua boate pública) pelo e-mail abaixo. Como os dados de uso são anônimos, para pedidos de exclusão informe, se possível, o "ID do aparelho" mostrado em Configurações → Testar envio de dados.</p>
 
-<h2>7. Contato</h2>
+<h2>8. Contato</h2>
 <p>DCast Game Studios · e-mail: <a href="mailto:dcastgamestudios@gmail.com">dcastgamestudios@gmail.com</a></p>
 
 <hr>
 <h1 id="en">Privacy Policy (English)</h1>
-<p>Nightclub CEO does not require an account and does not collect names, e-mails, phone numbers or location. Game progress is stored only on your device. Only if you consent, the game uses Google Analytics for Firebase to send anonymous usage data (game events, a random app-instance identifier and technical device information such as model, Android version, language, app version and approximate country). Analytics does not collect the advertising ID. You can turn data collection off at any time in Settings → "Dados de uso anônimos". Poster photos (optional VIP feature) are processed on the device and never uploaded. Optional rewarded video ads are served by Google AdMob, which may collect the device advertising ID, IP address, device information and ad interaction data to show, measure and (where allowed) personalize ads; where required by law (e.g. EU) Google's consent form is shown first. This version has no real-money purchases. The game is not directed at children under 13. Contact: <a href="mailto:dcastgamestudios@gmail.com">dcastgamestudios@gmail.com</a>.</p>
+<p>Nightclub CEO does not require an account and does not collect names, e-mails, phone numbers or location. Game progress is stored only on your device. Only if you consent, the game uses Google Analytics for Firebase to send anonymous usage data (game events, a random app-instance identifier and technical device information such as model, Android version, language, app version and approximate country). Analytics does not collect the advertising ID. You can turn data collection off at any time in Settings → "Dados de uso anônimos". Poster photos (optional VIP feature) are processed on the device and never uploaded. If you are signed in to Google Play Games, your player name and XP appear on the world leaderboards, and a public copy of your clubs (object layout, size, decoration, club name, stars and XP, linked to your Play Games player ID) is stored in Google Cloud Firestore so other players can visit it; only you can change it (Firebase Authentication with Play Games). Profanity in club names is shown with asterisks to others. Money, staff, prices, history and poster photos are not uploaded. Optional rewarded video ads are served by Google AdMob, which may collect the device advertising ID, IP address, device information and ad interaction data to show, measure and (where allowed) personalize ads; where required by law (e.g. EU) Google's consent form is shown first. The optional VIP Pass is a monthly subscription sold and processed entirely by Google Play; the game never receives your payment details. The game is not directed at children under 13. To delete your public club or other data, contact: <a href="mailto:dcastgamestudios@gmail.com">dcastgamestudios@gmail.com</a>.</p>
 </main>
 </body>
 </html>
